@@ -18,10 +18,8 @@ for i in range(len(nums)):
 
                 left += 1
                 right -= 1
-
             elif total < target:
                 left += 1
-
             else:
                 right -= 1
 
