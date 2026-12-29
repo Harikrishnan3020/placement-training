@@ -12,4 +12,5 @@ for i in range(len(a)):
 if symetric:
     print("Symetric")
 else:
-    print("Not a symetric")                
+    print("Not a symetric")  
+                  
