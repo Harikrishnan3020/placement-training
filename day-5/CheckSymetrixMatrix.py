@@ -13,4 +13,3 @@ if symetric:
     print("Symetric")
 else:
     print("Not a symetric")  
-                  
