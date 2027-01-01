@@ -12,3 +12,4 @@ for i in range(len(a)):
     else:        
         for j in range(len(a[i])-1,-1,-1):
             print(a[i][j],end=" ")            
+            
